@@ -1,1 +1,1 @@
-![homepage](Cloud Drive⁩ ▸ ⁨Documents⁩ ▸ ⁨GitHub⁩ ▸ ⁨salut⁩) Welcome to the salut wiki!
+![homepage](iCloud Drive⁩ ▸ ⁨Documents⁩ ▸ ⁨GitHub⁩ ▸ ⁨salut⁩) Welcome to the salut wiki!
